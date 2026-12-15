@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.gcode.3mf
+*.stl
+!tests/**/*.stl
+.DS_Store
+Thumbs.db

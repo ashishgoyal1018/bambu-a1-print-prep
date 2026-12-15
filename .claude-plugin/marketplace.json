@@ -1,0 +1,19 @@
+{
+  "name": "bambu-a1-print-prep",
+  "owner": {
+    "name": "Ashish Goyal"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for Bambu Lab A1 and A1 mini 3D printing."
+  },
+  "plugins": [
+    {
+      "name": "bambu-a1-print-prep",
+      "source": "./",
+      "description": "Prepare, slice and pre-flight check 3D prints for the Bambu Lab A1 mini and A1.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["3d-printing", "bambu-lab", "a1-mini", "a1"]
+    }
+  ]
+}

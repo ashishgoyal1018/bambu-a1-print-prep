@@ -1,0 +1,27 @@
+{
+  "description": "Bambu A1 / A1 mini print prep: remind Claude to use the skill on 3D-printing requests, and block delivery of sliced files that fail the pre-flight check.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/skills/bambu-a1-print-prep/hooks/run_python.sh\" print_prep_reminder.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/skills/bambu-a1-print-prep/hooks/run_python.sh\" gcode_gate.py",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}
