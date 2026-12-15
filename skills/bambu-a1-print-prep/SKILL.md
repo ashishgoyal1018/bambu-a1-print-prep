@@ -12,7 +12,15 @@ bed-slinger design with a larger bed, so the same rules apply.
 
 ## 1. Know the user's setup (ask once, then remember)
 
-Ask for anything you don't know, then keep it in memory or the project's CLAUDE.md:
+**First, read `my-setup.md` in this skill's folder if it exists.** It holds this user's printer, filaments and
+preferences, and it is private: it is git-ignored and never published.
+
+**This skill may be published publicly.** Put anything specific to this user (their filaments, presets, file paths,
+names, projects) in `my-setup.md`, never in SKILL.md, `references/` or the scripts. General lessons and measurements
+belong in `references/`.
+
+Ask for anything you don't know (and that isn't in `my-setup.md`), then save it to `my-setup.md` (copy
+`my-setup.example.md` to start):
 
 | Item | Default if the user doesn't say | Why it matters |
 |---|---|---|

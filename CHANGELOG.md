@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0
+
+- Private `my-setup.md` (git-ignored): the skill reads the user's own printer, filaments and preferences from it,
+  and keeps personal details out of the published files.
+- Auto-sync: `tools/sync-to-github.ps1` / `.sh` publish skill changes to GitHub after each Claude reply, with a
+  privacy guard, sanity checks and a patch-version bump; `tools/setup-auto-sync.ps1` sets it all up on Windows.
+
 ## 1.0.0
 
 First public release.

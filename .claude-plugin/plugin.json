@@ -1,6 +1,6 @@
 {
   "name": "bambu-a1-print-prep",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Prepare, slice and pre-flight check 3D prints for the Bambu Lab A1 mini and A1: filament budgets, multi-colour pauses without an AMS, bed-adhesion checks, lessons from real failed prints, and maintenance.",
   "author": {
     "name": "Ashish Goyal",

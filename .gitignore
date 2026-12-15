@@ -8,3 +8,7 @@ venv/
 !tests/**/*.stl
 .DS_Store
 Thumbs.db
+# private, never published
+skills/bambu-a1-print-prep/my-setup.md
+.sync-blocklist
+.sync.log

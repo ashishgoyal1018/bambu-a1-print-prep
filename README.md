@@ -160,6 +160,7 @@ bambu-a1-print-prep/
 ├── hooks/hooks.json             # registers the two hooks
 ├── skills/bambu-a1-print-prep/
 │   ├── SKILL.md                 # the workflow Claude follows
+│   ├── my-setup.example.md      # template for your private my-setup.md
 │   ├── references/
 │   │   ├── lessons.md           # 10 real failures, measured, with fixes
 │   │   ├── settings.md          # settings that worked, option tables, g/h throughput
@@ -168,7 +169,10 @@ bambu-a1-print-prep/
 │   │   └── maintenance.md       # plate, calibration, lubrication, nozzle, spares
 │   ├── scripts/                 # check_gcode3mf, filament_breakdown, bed_contact, color_layers
 │   └── hooks/                   # print_prep_reminder, gcode_gate, run_python.sh
-├── docs/hooks.md                # manual hook setup
+├── docs/
+│   ├── hooks.md                 # manual hook setup
+│   └── auto-sync.md             # publish your changes to GitHub automatically
+├── tools/                       # sync-to-github (.ps1/.sh), setup-auto-sync.ps1
 └── tests/                       # pytest suite (synthetic G-code and meshes)
 ```
 
@@ -183,6 +187,13 @@ bambu-a1-print-prep/
 - **Layer count ≠ height ÷ layer height** when supports use their own layer height (225 expected, 315 real).
 
 All the details are in [`references/lessons.md`](skills/bambu-a1-print-prep/references/lessons.md).
+
+## 🔄 Keep your copy in sync with GitHub
+
+Forked this or maintaining your own version? `tools/setup-auto-sync.ps1` (Windows) makes your clone the live skill
+Claude Code uses, and a Stop hook publishes every change automatically: privacy check, sanity checks, version bump,
+commit and push. Your own printer details stay in a private `my-setup.md` that is never published.
+See [docs/auto-sync.md](docs/auto-sync.md).
 
 ## 🧪 Development
 
